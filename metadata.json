@@ -1,0 +1,6 @@
+{
+  "name": "Spendly",
+  "description": "Smart, modern personal expense tracker with budget monitoring, visual spending trends, and offline Room persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

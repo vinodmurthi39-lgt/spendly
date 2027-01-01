@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+
+<html class="h-full" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "on-tertiary-fixed": "#002113", "background": "#f7f9fb", "outline-variant": "#bccac0", "on-primary": "#ffffff", "surface-dim": "#d8dadc", "primary-container": "#00855d", "surface-container-high": "#e6e8ea", "on-tertiary": "#ffffff", "on-surface-variant": "#3d4a42", "secondary": "#565e74", "error": "#ba1a1a", "primary-fixed": "#85f8c4", "surface-container-lowest": "#ffffff", "inverse-surface": "#2d3133", "on-tertiary-fixed-variant": "#005236", "on-surface": "#191c1e", "on-primary-container": "#f5fff7", "primary": "#006948", "secondary-fixed-dim": "#bec6e0", "surface": "#f7f9fb", "surface-variant": "#e0e3e5", "secondary-fixed": "#dae2fd", "on-error-container": "#93000a", "surface-container-highest": "#e0e3e5", "inverse-on-surface": "#eff1f3", "surface-bright": "#f7f9fb", "inverse-primary": "#68dba9", "on-secondary": "#ffffff", "surface-tint": "#006c4a", "on-background": "#191c1e", "on-primary-fixed-variant": "#005137", "primary-fixed-dim": "#68dba9", "on-secondary-fixed": "#131b2e", "tertiary-fixed-dim": "#4edea3", "error-container": "#ffdad6", "on-primary-fixed": "#002114", "surface-container": "#eceef0", "tertiary": "#006947", "on-secondary-fixed-variant": "#3f465c", "tertiary-fixed": "#6ffbbe", "secondary-container": "#dae2fd", "surface-container-low": "#f2f4f6", "tertiary-container": "#00855b", "outline": "#6d7a72", "on-tertiary-container": "#f5fff6", "on-error": "#ffffff" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "margin-sm": "1rem", "margin": "1.25rem", "gutter": "1rem", "space-lg": "1rem", "gutter-sm": "0.75rem", "space-xs": "0.25rem", "space-md": "0.75rem", "space-xl": "1.5rem", "space-sm": "0.5rem" }, fontFamily: { "body-md": ["Plus Jakarta Sans"], "display-hero": ["Plus Jakarta Sans"], "mono-numeric": ["Plus Jakarta Sans"], "label-sm": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"], "headline-sm": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "title": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "display-hero-mobile": ["Plus Jakarta Sans"] }, fontSize: { "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "display-hero": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.03em", "fontWeight": "700" }], "mono-numeric": ["15px", { "lineHeight": "20px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "600" }], "label-md": ["13px", { "lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "600" }], "headline-sm": ["18px", { "lineHeight": "24px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "headline-lg": ["26px", { "lineHeight": "32px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "title": ["16px", { "lineHeight": "22px", "letterSpacing": "-0.005em", "fontWeight": "600" }], "headline-md": ["20px", { "lineHeight": "26px", "letterSpacing": "-0.015em", "fontWeight": "600" }], "body-sm": ["13px", { "lineHeight": "18px", "fontWeight": "400" }], "display-hero-mobile": ["32px", { "lineHeight": "38px", "letterSpacing": "-0.025em", "fontWeight": "700" }] } } } };</script><style>@layer base { html, body { min-height: 100%; margin: 0; padding: 0; background-color: #f7f9fb; } .pb-safe { padding-bottom: env(safe-area-inset-bottom, 16px); } .pt-safe { padding-top: env(safe-area-inset-top, 0px); } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-on-surface antialiased flex flex-col min-h-full"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-margin flex items-center justify-between"><div class="flex items-center gap-space-sm"><img alt="Spendly App Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9Pid8qm4s2Gk9c5uWcE_3FWecgf8gyo5NtQTBIVeDPQxAdyxyD2A27DjnQVXk0sQp4UplJNMhV9Mc5xk1OUfpOuDnWYpt_cDbtBBGSTiJFtCYaDgIuyr4deoiF6odTA2xx351Sg_W-fiSLi4ynt7fOddMcMFvh5VsN34qlHzcDrXnSVzV-PxsogapWicRBjD-HM15w94md-biVk11GuDp8XhNT7dFc3BDnwq4CN_8x97eE8lttl8"/><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight">Spendly</span></div><div class="flex items-center gap-space-xs"><button aria-label="Notifications" class="w-11 h-11 flex items-center justify-center text-on-surface-variant rounded-full active:bg-surface-container"><span class="material-symbols-outlined text-[22px]">notifications</span></button><a class="w-11 h-11 flex items-center justify-center rounded-full active:opacity-80" data-path="profile" href="#"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCeSpp-iFHOKEcD8AU9UqaEyz-g6EcbmxO2bgJXEAjyTwHCkPtz_k9FQG3MwELZ43NZve3p7G3KCN6la43X4pALdHcNLfTIp5bN2iJuLpBHqEOZKaX7ro8I8aXJHs3L1KNneQ92Rpn7fUrAoOS6jxiefyaqr5OTPaRhmYFGb1MPZP4WiztCQOcuMqgVD9CzlvXFtD4kWcl7R5X10s0VwM47nDH_jT0ybLqaxtAVxssV_mD6Z0yFQgo"/></a></div></div></header><main class="flex-1 w-full bg-surface pt-16 pb-28"><div class="flex flex-col w-full px-margin pb-6 gap-space-xl">
+<section class="flex flex-col gap-space-xs pt-2">
+<div class="flex items-center justify-between">
+<div>
+<h1 class="font-headline-md text-headline-md text-on-surface tracking-tight">Good morning, Sarah</h1>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Here is your financial summary for October</p>
+</div>
+<div class="flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed shadow-sm">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider">Live Sync</span>
+</div>
+</div>
+</section>
+<section class="relative overflow-hidden rounded-[24px] bg-primary text-on-primary p-5 shadow-[0_8px_30px_rgba(0,105,72,0.18)]">
+<div class="absolute -right-12 -top-12 w-44 h-44 rounded-full bg-primary-fixed opacity-20 blur-3xl pointer-events-none"></div>
+<div class="absolute -left-10 -bottom-10 w-40 h-40 rounded-full bg-tertiary-fixed opacity-15 blur-2xl pointer-events-none"></div>
+<div class="relative z-10 flex flex-col gap-space-lg">
+<div class="flex justify-between items-start">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-primary-fixed-dim uppercase tracking-wider">Total Available Balance</span>
+<div class="flex items-baseline gap-2 mt-0.5">
+<span class="font-display-hero-mobile text-display-hero-mobile text-on-primary tracking-tight">$8,450.20</span>
+<span class="material-symbols-outlined text-primary-fixed text-lg" title="Secured and verified">verified_user</span>
+</div>
+</div>
+<div class="p-2 rounded-xl bg-on-primary/10 backdrop-blur-md">
+<span class="material-symbols-outlined text-[20px] text-primary-fixed">account_balance</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-2.5">
+<div class="flex flex-col p-3 rounded-xl bg-on-primary/10 backdrop-blur-md">
+<span class="font-label-sm text-label-sm text-on-primary-container/80">Monthly Spent</span>
+<span class="font-title text-title text-on-primary mt-0.5">$2,184.50</span>
+<div class="flex items-center gap-1 mt-1.5">
+<span class="inline-flex items-center px-1.5 py-0.5 rounded-full bg-primary-fixed-dim/20 text-primary-fixed text-[10px] font-label-sm">
+<span class="material-symbols-outlined text-[12px] mr-0.5">trending_down</span>-4.2%
+            </span>
+<span class="font-label-sm text-[10px] text-on-primary-container/70 truncate">vs Sep</span>
+</div>
+</div>
+<div class="flex flex-col p-3 rounded-xl bg-on-primary/10 backdrop-blur-md">
+<div class="flex justify-between items-center">
+<span class="font-label-sm text-label-sm text-on-primary-container/80">Remaining</span>
+<span class="font-label-sm text-label-sm text-primary-fixed">62% used</span>
+</div>
+<span class="font-title text-title text-on-primary mt-0.5">$1,315.50</span>
+<div class="w-full bg-on-primary/20 h-1.5 rounded-full mt-2 overflow-hidden">
+<div class="bg-primary-fixed h-full rounded-full w-[62%] transition-all duration-700"></div>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-2 pt-1 overflow-x-auto no-scrollbar">
+<button class="flex items-center justify-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-primary-fixed text-on-primary-fixed font-label-md text-label-md shadow-sm active:scale-95 transition-transform whitespace-nowrap">
+<span class="material-symbols-outlined text-[18px]">add_circle</span>
+          Add Expense
+        </button>
+<button class="flex items-center justify-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-on-primary/15 text-on-primary font-label-md text-label-md backdrop-blur-md active:bg-on-primary/25 transition-colors whitespace-nowrap">
+<span class="material-symbols-outlined text-[18px]">tune</span>
+          Set Budget
+        </button>
+<button class="flex items-center justify-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-on-primary/15 text-on-primary font-label-md text-label-md backdrop-blur-md active:bg-on-primary/25 transition-colors whitespace-nowrap">
+<span class="material-symbols-outlined text-[18px]">file_download</span>
+          Export
+        </button>
+</div>
+</div>
+</section>
+<section class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Spending Overview</h2>
+<div class="flex bg-surface-container rounded-full p-0.5">
+<button class="px-3 py-1 rounded-full font-label-sm text-label-sm bg-surface-container-lowest text-on-surface shadow-sm transition-all" id="toggle-weekly">Weekly</button>
+<button class="px-3 py-1 rounded-full font-label-sm text-label-sm text-on-surface-variant transition-all" id="toggle-monthly">Monthly</button>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-4 rounded-2xl shadow-sm flex flex-col gap-4">
+<div class="flex items-center justify-between">
+<div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Daily Average</span>
+<div class="flex items-center gap-2">
+<span class="font-headline-sm text-headline-sm text-on-surface">$89.00</span>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded-full bg-surface-container text-on-surface-variant">Target $100</span>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<div class="flex items-center gap-1">
+<span class="w-2.5 h-2.5 rounded-sm bg-primary"></span>
+<span class="font-label-sm text-[11px] text-on-surface-variant">Spend</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="w-2.5 h-0.5 bg-secondary"></span>
+<span class="font-label-sm text-[11px] text-on-surface-variant">Avg</span>
+</div>
+</div>
+</div>
+<div class="w-full h-44 relative">
+<svg class="w-full h-full overflow-visible" preserveaspectratio="none" viewbox="0 0 320 160">
+<defs>
+<lineargradient id="areaGradient" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="#006948" stop-opacity="0.25"></stop>
+<stop offset="100%" stop-color="#006948" stop-opacity="0.0"></stop>
+</lineargradient>
+</defs>
+<line stroke="#f2f4f6" stroke-width="1" x1="0" x2="320" y1="130" y2="130"></line>
+<line stroke="#f2f4f6" stroke-width="1" x1="0" x2="320" y1="90" y2="90"></line>
+<line stroke="#f2f4f6" stroke-width="1" x1="0" x2="320" y1="50" y2="50"></line>
+<line opacity="0.6" stroke="#565e74" stroke-dasharray="3 3" stroke-width="1.2" x1="0" x2="320" y1="89" y2="89"></line>
+<rect class="fill-surface-container" height="25" rx="4" width="16" x="18" y="125"></rect>
+<rect class="fill-surface-container" height="80" rx="4" width="16" x="63" y="70"></rect>
+<rect class="fill-surface-container" height="17" rx="4" width="16" x="108" y="133"></rect>
+<rect class="fill-surface-container" height="55" rx="4" width="16" x="153" y="95"></rect>
+<rect class="fill-primary-fixed" height="130" rx="4" width="16" x="198" y="20"></rect>
+<rect class="fill-surface-container" height="62" rx="4" width="16" x="243" y="88"></rect>
+<rect class="fill-surface-container" height="22" rx="4" width="16" x="288" y="128"></rect>
+<path d="M 26 125 C 45 110, 50 70, 71 70 C 90 70, 95 133, 116 133 C 135 133, 145 95, 161 95 C 180 95, 185 20, 206 20 C 225 20, 235 88, 251 88 C 270 88, 280 128, 296 128 L 296 150 L 26 150 Z" fill="url(#areaGradient)"></path>
+<path d="M 26 125 C 45 110, 50 70, 71 70 C 90 70, 95 133, 116 133 C 135 133, 145 95, 161 95 C 180 95, 185 20, 206 20 C 225 20, 235 88, 251 88 C 270 88, 280 128, 296 128" fill="none" stroke="#006948" stroke-linecap="round" stroke-width="2.5"></path>
+<circle class="fill-surface-container-lowest stroke-primary stroke-2" cx="26" cy="125" r="3.5"></circle>
+<circle class="fill-surface-container-lowest stroke-primary stroke-2" cx="71" cy="70" r="3.5"></circle>
+<circle class="fill-surface-container-lowest stroke-primary stroke-2" cx="116" cy="133" r="3.5"></circle>
+<circle class="fill-surface-container-lowest stroke-primary stroke-2" cx="161" cy="95" r="3.5"></circle>
+<circle class="fill-primary stroke-surface-container-lowest stroke-2" cx="206" cy="20" r="5"></circle>
+<circle class="fill-surface-container-lowest stroke-primary stroke-2" cx="251" cy="88" r="3.5"></circle>
+<circle class="fill-surface-container-lowest stroke-primary stroke-2" cx="296" cy="128" r="3.5"></circle>
+</svg>
+<div class="absolute -top-1 left-[180px] bg-inverse-surface text-inverse-on-surface px-2 py-0.5 rounded-md text-[10px] font-label-sm shadow-md pointer-events-none">
+          Fri: $210
+        </div>
+</div>
+<div class="flex justify-between items-center text-center px-2 pt-1 border-t-0">
+<span class="font-label-sm text-[11px] text-on-surface-variant w-8">Mon</span>
+<span class="font-label-sm text-[11px] text-on-surface-variant w-8">Tue</span>
+<span class="font-label-sm text-[11px] text-on-surface-variant w-8">Wed</span>
+<span class="font-label-sm text-[11px] text-on-surface-variant w-8">Thu</span>
+<span class="font-label-sm text-[11px] font-headline-sm text-primary w-8">Fri</span>
+<span class="font-label-sm text-[11px] text-on-surface-variant w-8">Sat</span>
+<span class="font-label-sm text-[11px] text-on-surface-variant w-8">Sun</span>
+</div>
+</div>
+</section>
+<section class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Categories</h2>
+<span class="font-label-sm text-label-sm text-primary">5 Active</span>
+</div>
+<div class="flex items-center gap-2.5 overflow-x-auto pb-1 no-scrollbar -mx-margin px-margin">
+<div class="flex items-center gap-2.5 p-2.5 pl-3 pr-4 rounded-xl bg-surface-container-lowest shadow-sm flex-shrink-0 cursor-pointer active:scale-95 transition-transform">
+<div class="w-9 h-9 rounded-lg bg-primary-fixed/30 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[19px]">local_grocery_store</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Groceries</span>
+<span class="font-title text-title text-on-surface leading-tight">$540</span>
+</div>
+</div>
+<div class="flex items-center gap-2.5 p-2.5 pl-3 pr-4 rounded-xl bg-surface-container-lowest shadow-sm flex-shrink-0 cursor-pointer active:scale-95 transition-transform">
+<div class="w-9 h-9 rounded-lg bg-secondary-container text-on-secondary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-[19px]">restaurant</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Dining</span>
+<span class="font-title text-title text-on-surface leading-tight">$380</span>
+</div>
+</div>
+<div class="flex items-center gap-2.5 p-2.5 pl-3 pr-4 rounded-xl bg-surface-container-lowest shadow-sm flex-shrink-0 cursor-pointer active:scale-95 transition-transform">
+<div class="w-9 h-9 rounded-lg bg-tertiary-fixed-dim/30 text-tertiary flex items-center justify-center">
+<span class="material-symbols-outlined text-[19px]">commute</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Transport</span>
+<span class="font-title text-title text-on-surface leading-tight">$145</span>
+</div>
+</div>
+<div class="flex items-center gap-2.5 p-2.5 pl-3 pr-4 rounded-xl bg-surface-container-lowest shadow-sm flex-shrink-0 cursor-pointer active:scale-95 transition-transform">
+<div class="w-9 h-9 rounded-lg bg-secondary-fixed text-on-secondary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-[19px]">theater_comedy</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Entertainment</span>
+<span class="font-title text-title text-on-surface leading-tight">$210</span>
+</div>
+</div>
+<div class="flex items-center gap-2.5 p-2.5 pl-3 pr-4 rounded-xl bg-surface-container-lowest shadow-sm flex-shrink-0 cursor-pointer active:scale-95 transition-transform">
+<div class="w-9 h-9 rounded-lg bg-surface-container-highest text-on-surface flex items-center justify-center">
+<span class="material-symbols-outlined text-[19px]">bolt</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Utilities</span>
+<span class="font-title text-title text-on-surface leading-tight">$180</span>
+</div>
+</div>
+</div>
+</section>
+<section class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Recent Transactions</h2>
+<a class="font-label-md text-label-md text-primary active:opacity-70 transition-opacity" href="#">See all</a>
+</div>
+<div class="bg-surface-container-lowest rounded-2xl p-2 shadow-sm flex flex-col divide-y divide-surface-container-low">
+<div class="flex items-center justify-between p-3 rounded-xl hover:bg-surface-container-low/50 transition-colors">
+<div class="flex items-center gap-3 min-w-0">
+<div class="w-11 h-11 rounded-xl bg-primary-fixed/25 text-primary flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[20px]">shopping_basket</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-title text-title text-on-surface truncate">Whole Foods Market</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Groceries • Today, 2:15 PM</span>
+</div>
+</div>
+<div class="flex flex-col items-end flex-shrink-0 pl-2">
+<span class="font-mono-numeric text-mono-numeric text-on-surface tracking-tight">-$64.20</span>
+<span class="font-label-sm text-[10px] text-primary">Checking</span>
+</div>
+</div>
+<div class="flex items-center justify-between p-3 rounded-xl hover:bg-surface-container-low/50 transition-colors">
+<div class="flex items-center gap-3 min-w-0">
+<div class="w-11 h-11 rounded-xl bg-tertiary-fixed-dim/25 text-tertiary flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[20px]">directions_car</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-title text-title text-on-surface truncate">Uber Ride</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Transport • Yesterday, 8:40 PM</span>
+</div>
+</div>
+<div class="flex flex-col items-end flex-shrink-0 pl-2">
+<span class="font-mono-numeric text-mono-numeric text-on-surface tracking-tight">-$24.50</span>
+<span class="font-label-sm text-[10px] text-secondary">Credit Card</span>
+</div>
+</div>
+<div class="flex items-center justify-between p-3 rounded-xl hover:bg-surface-container-low/50 transition-colors">
+<div class="flex items-center gap-3 min-w-0">
+<div class="w-11 h-11 rounded-xl bg-secondary-fixed/40 text-secondary flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[20px]">movie</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-title text-title text-on-surface truncate">Netflix Subscription</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Entertainment • Oct 22</span>
+</div>
+</div>
+<div class="flex flex-col items-end flex-shrink-0 pl-2">
+<span class="font-mono-numeric text-mono-numeric text-on-surface tracking-tight">-$15.99</span>
+<span class="font-label-sm text-[10px] text-secondary">Auto-pay</span>
+</div>
+</div>
+<div class="flex items-center justify-between p-3 rounded-xl hover:bg-surface-container-low/50 transition-colors">
+<div class="flex items-center gap-3 min-w-0">
+<div class="w-11 h-11 rounded-xl bg-secondary-container/50 text-on-secondary-container flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[20px]">local_cafe</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-title text-title text-on-surface truncate">Blue Bottle Coffee</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Dining • Oct 21</span>
+</div>
+</div>
+<div class="flex flex-col items-end flex-shrink-0 pl-2">
+<span class="font-mono-numeric text-mono-numeric text-on-surface tracking-tight">-$7.40</span>
+<span class="font-label-sm text-[10px] text-primary">Apple Pay</span>
+</div>
+</div>
+</div>
+</section>
+</div>
+<script>
+  const wBtn = document.getElementById('toggle-weekly');
+  const mBtn = document.getElementById('toggle-monthly');
+
+  if (wBtn && mBtn) {
+    wBtn.addEventListener('click', () => {
+      wBtn.className = 'px-3 py-1 rounded-full font-label-sm text-label-sm bg-surface-container-lowest text-on-surface shadow-sm transition-all';
+      mBtn.className = 'px-3 py-1 rounded-full font-label-sm text-label-sm text-on-surface-variant transition-all';
+    });
+
+    mBtn.addEventListener('click', () => {
+      mBtn.className = 'px-3 py-1 rounded-full font-label-sm text-label-sm bg-surface-container-lowest text-on-surface shadow-sm transition-all';
+      wBtn.className = 'px-3 py-1 rounded-full font-label-sm text-label-sm text-on-surface-variant transition-all';
+    });
+  }
+</script></main><div class="fixed bottom-0 w-full z-50 pb-safe pointer-events-none"><div class="px-margin pb-space-sm pointer-events-auto"><nav class="relative bg-surface-container-lowest/90 backdrop-blur-xl rounded-full shadow-[0_8px_30px_rgb(0,0,0,0.08)] px-space-sm py-space-xs" data-active-classes="text-primary font-label-md"><div class="flex items-center justify-between h-14"><a aria-current="page" class="flex-1 flex flex-col items-center justify-center min-w-[44px] h-11 transition-colors text-primary font-label-md" data-path="dashboard" href="#"><span class="material-symbols-outlined text-[22px]">grid_view</span><span class="font-label-sm text-label-sm mt-0.5">Home</span></a><a class="flex-1 flex flex-col items-center justify-center min-w-[44px] h-11 text-on-surface-variant transition-colors" data-path="transactions" href="#"><span class="material-symbols-outlined text-[22px]">receipt_long</span><span class="font-label-sm text-label-sm mt-0.5">Expenses</span></a><div class="flex-1 flex items-center justify-center"><a class="w-12 h-12 rounded-full bg-primary text-on-primary flex items-center justify-center shadow-[0_4px_14px_rgba(0,105,72,0.35)] active:scale-95 transition-transform" data-path="add-expense" href="#"><span class="material-symbols-outlined text-[26px]">add</span></a></div><a class="flex-1 flex flex-col items-center justify-center min-w-[44px] h-11 text-on-surface-variant transition-colors" data-path="analytics" href="#"><span class="material-symbols-outlined text-[22px]">bar_chart_4_bars</span><span class="font-label-sm text-label-sm mt-0.5">Analytics</span></a><a class="flex-1 flex flex-col items-center justify-center min-w-[44px] h-11 text-on-surface-variant transition-colors" data-path="budget-planner" href="#"><span class="material-symbols-outlined text-[22px]">account_balance_wallet</span><span class="font-label-sm text-label-sm mt-0.5">Budgets</span></a></div></nav></div></div></body></html>

@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+
+<html class="h-full" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "on-tertiary-fixed": "#002113", "background": "#f7f9fb", "outline-variant": "#bccac0", "on-primary": "#ffffff", "surface-dim": "#d8dadc", "primary-container": "#00855d", "surface-container-high": "#e6e8ea", "on-tertiary": "#ffffff", "on-surface-variant": "#3d4a42", "secondary": "#565e74", "error": "#ba1a1a", "primary-fixed": "#85f8c4", "surface-container-lowest": "#ffffff", "inverse-surface": "#2d3133", "on-tertiary-fixed-variant": "#005236", "on-surface": "#191c1e", "on-primary-container": "#f5fff7", "primary": "#006948", "secondary-fixed-dim": "#bec6e0", "surface": "#f7f9fb", "surface-variant": "#e0e3e5", "secondary-fixed": "#dae2fd", "on-error-container": "#93000a", "surface-container-highest": "#e0e3e5", "inverse-on-surface": "#eff1f3", "surface-bright": "#f7f9fb", "inverse-primary": "#68dba9", "on-secondary": "#ffffff", "surface-tint": "#006c4a", "on-background": "#191c1e", "on-primary-fixed-variant": "#005137", "primary-fixed-dim": "#68dba9", "on-secondary-fixed": "#131b2e", "tertiary-fixed-dim": "#4edea3", "error-container": "#ffdad6", "on-primary-fixed": "#002114", "surface-container": "#eceef0", "tertiary": "#006947", "on-secondary-fixed-variant": "#3f465c", "tertiary-fixed": "#6ffbbe", "secondary-container": "#dae2fd", "surface-container-low": "#f2f4f6", "tertiary-container": "#00855b", "outline": "#6d7a72", "on-tertiary-container": "#f5fff6", "on-error": "#ffffff" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "margin-sm": "1rem", "margin": "1.25rem", "gutter": "1rem", "space-lg": "1rem", "gutter-sm": "0.75rem", "space-xs": "0.25rem", "space-md": "0.75rem", "space-xl": "1.5rem", "space-sm": "0.5rem" }, fontFamily: { "body-md": ["Plus Jakarta Sans"], "display-hero": ["Plus Jakarta Sans"], "mono-numeric": ["Plus Jakarta Sans"], "label-sm": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"], "headline-sm": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "title": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "display-hero-mobile": ["Plus Jakarta Sans"] }, fontSize: { "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "display-hero": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.03em", "fontWeight": "700" }], "mono-numeric": ["15px", { "lineHeight": "20px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "600" }], "label-md": ["13px", { "lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "600" }], "headline-sm": ["18px", { "lineHeight": "24px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "headline-lg": ["26px", { "lineHeight": "32px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "title": ["16px", { "lineHeight": "22px", "letterSpacing": "-0.005em", "fontWeight": "600" }], "headline-md": ["20px", { "lineHeight": "26px", "letterSpacing": "-0.015em", "fontWeight": "600" }], "body-sm": ["13px", { "lineHeight": "18px", "fontWeight": "400" }], "display-hero-mobile": ["32px", { "lineHeight": "38px", "letterSpacing": "-0.025em", "fontWeight": "700" }] } } } };</script><style>@layer base { html, body { min-height: 100%; margin: 0; padding: 0; background-color: #f7f9fb; } .pb-safe { padding-bottom: env(safe-area-inset-bottom, 16px); } .pt-safe { padding-top: env(safe-area-inset-top, 0px); } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-on-surface antialiased flex flex-col min-h-full"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-margin flex items-center justify-between"><div class="flex items-center gap-space-sm"><img alt="Spendly App Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9Pid8qm4s2Gk9c5uWcE_3FWecgf8gyo5NtQTBIVeDPQxAdyxyD2A27DjnQVXk0sQp4UplJNMhV9Mc5xk1OUfpOuDnWYpt_cDbtBBGSTiJFtCYaDgIuyr4deoiF6odTA2xx351Sg_W-fiSLi4ynt7fOddMcMFvh5VsN34qlHzcDrXnSVzV-PxsogapWicRBjD-HM15w94md-biVk11GuDp8XhNT7dFc3BDnwq4CN_8x97eE8lttl8"/><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight">Spendly</span></div><div class="flex items-center gap-space-xs"><button aria-label="Notifications" class="w-11 h-11 flex items-center justify-center text-on-surface-variant rounded-full active:bg-surface-container"><span class="material-symbols-outlined text-[22px]">notifications</span></button><a class="w-11 h-11 flex items-center justify-center rounded-full active:opacity-80" data-path="profile" href="#"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCeSpp-iFHOKEcD8AU9UqaEyz-g6EcbmxO2bgJXEAjyTwHCkPtz_k9FQG3MwELZ43NZve3p7G3KCN6la43X4pALdHcNLfTIp5bN2iJuLpBHqEOZKaX7ro8I8aXJHs3L1KNneQ92Rpn7fUrAoOS6jxiefyaqr5OTPaRhmYFGb1MPZP4WiztCQOcuMqgVD9CzlvXFtD4kWcl7R5X10s0VwM47nDH_jT0ybLqaxtAVxssV_mD6Z0yFQgo"/></a></div></div></header><main class="flex-1 w-full bg-surface pt-16 pb-28"><div class="flex flex-col w-full px-margin pb-6 gap-space-xl">
+<!-- Top Title & Spatial Anchor -->
+<div class="flex items-end justify-between pt-2">
+<div>
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-wider block mb-1">Activity Ledger</span>
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">All Transactions</h1>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">48 transactions this month</p>
+</div>
+<button aria-label="Export or download transactions" class="h-10 px-space-md rounded-xl bg-surface-container flex items-center gap-space-xs text-on-surface-variant active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[18px]">file_download</span>
+<span class="font-label-md text-label-md text-on-surface">Export</span>
+</button>
+</div>
+<!-- Search & Filter Area -->
+<div class="flex flex-col gap-space-md">
+<!-- Search Input Field -->
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-4 text-[20px] text-on-surface-variant pointer-events-none">search</span>
+<input class="w-full h-[50px] pl-11 pr-11 bg-surface-container-lowest rounded-xl font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none focus:bg-surface-container-lowest shadow-[0_2px_8px_rgba(0,0,0,0.03)] transition-all" id="search-input" placeholder="Search merchant, category, notes..." type="text"/>
+<button aria-label="Clear search text" class="absolute right-3.5 w-7 h-7 flex items-center justify-center rounded-full bg-surface-container-high text-on-surface-variant opacity-0 pointer-events-none transition-opacity active:scale-90" id="search-clear-btn">
+<span class="material-symbols-outlined text-[16px]">close</span>
+</button>
+</div>
+<!-- Filter Pills Horizontal Carousel -->
+<div class="flex items-center gap-space-xs overflow-x-auto no-scrollbar -mx-margin px-margin py-1">
+<button class="filter-pill flex-shrink-0 px-4 py-2 rounded-full font-label-md text-label-md bg-surface-container-lowest text-on-surface-variant shadow-[0_1px_4px_rgba(0,0,0,0.04)] active:scale-95 transition-all" data-filter="all">
+        All
+      </button>
+<button class="filter-pill flex-shrink-0 px-4 py-2 rounded-full font-label-md text-label-md bg-surface-container-lowest text-on-surface-variant shadow-[0_1px_4px_rgba(0,0,0,0.04)] active:scale-95 transition-all" data-filter="expenses">
+        Expenses
+      </button>
+<button class="filter-pill flex-shrink-0 px-4 py-2 rounded-full font-label-md text-label-md bg-surface-container-lowest text-on-surface-variant shadow-[0_1px_4px_rgba(0,0,0,0.04)] active:scale-95 transition-all" data-filter="income">
+        Income
+      </button>
+<button class="filter-pill active-pill flex-shrink-0 px-4 py-2 rounded-full font-label-md text-label-md bg-inverse-surface text-inverse-on-surface shadow-[0_2px_8px_rgba(0,0,0,0.12)] active:scale-95 transition-all" data-filter="month">
+        This Month
+      </button>
+<button class="filter-pill flex-shrink-0 pl-3.5 pr-2.5 py-2 rounded-full font-label-md text-label-md bg-surface-container-lowest text-on-surface-variant shadow-[0_1px_4px_rgba(0,0,0,0.04)] active:scale-95 transition-all flex items-center gap-1" data-filter="category">
+<span>Categories</span>
+<span class="material-symbols-outlined text-[16px]">arrow_drop_down</span>
+</button>
+<button class="filter-pill flex-shrink-0 pl-3.5 pr-2.5 py-2 rounded-full font-label-md text-label-md bg-surface-container-lowest text-on-surface-variant shadow-[0_1px_4px_rgba(0,0,0,0.04)] active:scale-95 transition-all flex items-center gap-1" data-filter="payment">
+<span>Payment</span>
+<span class="material-symbols-outlined text-[16px]">arrow_drop_down</span>
+</button>
+</div>
+</div>
+<!-- Monthly Summary Insight Banner -->
+<div class="relative overflow-hidden rounded-xl bg-surface-container-lowest p-space-lg shadow-[0_4px_20px_-4px_rgba(0,0,0,0.05)]">
+<!-- Subtle Ambient Glow -->
+<div class="absolute -top-12 -right-12 w-32 h-32 rounded-full bg-primary-fixed/20 blur-2xl pointer-events-none"></div>
+<div class="relative flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs text-primary">
+<span class="material-symbols-outlined text-[20px]">insights</span>
+<span class="font-label-md text-label-md">Monthly Velocity</span>
+</div>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded-full bg-primary-fixed-dim/20 text-on-surface font-mono-numeric">38 Purchases</span>
+</div>
+<div class="flex items-baseline justify-between pt-1">
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Total Spent</span>
+<div class="font-headline-lg text-headline-lg text-on-surface tracking-tight mt-0.5">$2,184.50</div>
+</div>
+<div class="text-right">
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Average / Run</span>
+<div class="font-mono-numeric text-mono-numeric text-on-surface mt-0.5 font-bold">$57.48</div>
+</div>
+</div>
+<!-- Micro Visual Metric Bar -->
+<div class="w-full bg-surface-container h-2 rounded-full overflow-hidden flex mt-1">
+<div class="bg-primary h-full w-[64%] rounded-full"></div>
+<div class="bg-secondary-fixed-dim h-full w-[22%] ml-1 rounded-full"></div>
+<div class="bg-tertiary-fixed-dim h-full w-[14%] ml-1 rounded-full"></div>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm pt-0.5">
+<span class="flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-primary"></span> Dining 64%</span>
+<span class="flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-secondary-fixed-dim"></span> Groceries 22%</span>
+<span class="flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-tertiary-fixed-dim"></span> Other 14%</span>
+</div>
+</div>
+</div>
+<!-- Grouped Transactions Section -->
+<div class="flex flex-col gap-space-xl" id="transaction-groups">
+<!-- Group 1: Today, Oct 24 -->
+<div class="transaction-group flex flex-col gap-space-sm">
+<div class="flex items-center justify-between px-1">
+<span class="font-label-md text-label-md text-on-surface font-semibold tracking-wide">Today, Oct 24</span>
+<span class="font-mono-numeric text-label-sm text-on-surface-variant">2 items • -$55.30</span>
+</div>
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0_2px_12px_rgba(0,0,0,0.03)] flex flex-col">
+<!-- Row 1: Bistro Verde -->
+<div class="transaction-item px-space-md py-3.5 flex items-center justify-between active:bg-surface-container-low transition-colors" data-category="food dining" data-merchant="bistro verde" data-type="expense">
+<div class="flex items-center gap-space-md min-w-0">
+<div class="w-11 h-11 rounded-xl bg-error-container/60 text-error flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[22px]">restaurant</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-title text-title text-on-surface truncate">Bistro Verde</span>
+<div class="flex items-center gap-1.5 mt-0.5">
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Food &amp; Dining</span>
+<span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+<span class="font-label-sm text-label-sm text-secondary bg-surface-container px-1.5 py-0.5 rounded">Chase Sapphire</span>
+</div>
+</div>
+</div>
+<div class="text-right flex-shrink-0 pl-3">
+<div class="font-headline-sm text-headline-sm text-on-surface font-mono-numeric">-$48.50</div>
+<span class="font-label-sm text-label-sm text-outline block mt-0.5">1:15 PM</span>
+</div>
+</div>
+<div class="h-[1px] bg-surface-container mx-space-md"></div>
+<!-- Row 2: Blue Bottle Coffee -->
+<div class="transaction-item px-space-md py-3.5 flex items-center justify-between active:bg-surface-container-low transition-colors" data-category="food dining" data-merchant="blue bottle coffee" data-type="expense">
+<div class="flex items-center gap-space-md min-w-0">
+<div class="w-11 h-11 rounded-xl bg-secondary-container/70 text-secondary flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[22px]">local_cafe</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-title text-title text-on-surface truncate">Blue Bottle Coffee</span>
+<div class="flex items-center gap-1.5 mt-0.5">
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Food &amp; Dining</span>
+<span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+<span class="font-label-sm text-label-sm text-secondary bg-surface-container px-1.5 py-0.5 rounded">Apple Pay</span>
+</div>
+</div>
+</div>
+<div class="text-right flex-shrink-0 pl-3">
+<div class="font-headline-sm text-headline-sm text-on-surface font-mono-numeric">-$6.80</div>
+<span class="font-label-sm text-label-sm text-outline block mt-0.5">8:42 AM</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Group 2: Yesterday, Oct 23 -->
+<div class="transaction-group flex flex-col gap-space-sm">
+<div class="flex items-center justify-between px-1">
+<span class="font-label-md text-label-md text-on-surface font-semibold tracking-wide">Yesterday, Oct 23</span>
+<span class="font-mono-numeric text-label-sm text-on-surface-variant">2 items • -$126.30</span>
+</div>
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0_2px_12px_rgba(0,0,0,0.03)] flex flex-col">
+<!-- Row 1: Whole Foods Market -->
+<div class="transaction-item px-space-md py-3.5 flex items-center justify-between active:bg-surface-container-low transition-colors" data-category="groceries" data-merchant="whole foods market" data-type="expense">
+<div class="flex items-center gap-space-md min-w-0">
+<div class="w-11 h-11 rounded-xl bg-primary-fixed/40 text-primary flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[22px]">shopping_cart</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-title text-title text-on-surface truncate">Whole Foods Market</span>
+<div class="flex items-center gap-1.5 mt-0.5">
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Groceries</span>
+<span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+<span class="font-label-sm text-label-sm text-secondary bg-surface-container px-1.5 py-0.5 rounded">Apple Pay</span>
+</div>
+</div>
+</div>
+<div class="text-right flex-shrink-0 pl-3">
+<div class="font-headline-sm text-headline-sm text-on-surface font-mono-numeric">-$84.20</div>
+<span class="font-label-sm text-label-sm text-outline block mt-0.5">6:20 PM</span>
+</div>
+</div>
+<div class="h-[1px] bg-surface-container mx-space-md"></div>
+<!-- Row 2: Shell Oil Gas Station -->
+<div class="transaction-item px-space-md py-3.5 flex items-center justify-between active:bg-surface-container-low transition-colors" data-category="transport" data-merchant="shell oil gas station" data-type="expense">
+<div class="flex items-center gap-space-md min-w-0">
+<div class="w-11 h-11 rounded-xl bg-surface-container-high text-on-surface-variant flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[22px]">local_gas_station</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-title text-title text-on-surface truncate">Shell Oil Gas Station</span>
+<div class="flex items-center gap-1.5 mt-0.5">
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Transport</span>
+<span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+<span class="font-label-sm text-label-sm text-secondary bg-surface-container px-1.5 py-0.5 rounded">Chase Sapphire</span>
+</div>
+</div>
+</div>
+<div class="text-right flex-shrink-0 pl-3">
+<div class="font-headline-sm text-headline-sm text-on-surface font-mono-numeric">-$42.10</div>
+<span class="font-label-sm text-label-sm text-outline block mt-0.5">9:12 AM</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Group 3: Tuesday, Oct 22 -->
+<div class="transaction-group flex flex-col gap-space-sm">
+<div class="flex items-center justify-between px-1">
+<span class="font-label-md text-label-md text-on-surface font-semibold tracking-wide">Tuesday, Oct 22</span>
+<span class="font-mono-numeric text-label-sm text-primary font-semibold">Net: +$1,117.60</span>
+</div>
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0_2px_12px_rgba(0,0,0,0.03)] flex flex-col">
+<!-- Row 1: Target Superstore -->
+<div class="transaction-item px-space-md py-3.5 flex items-center justify-between active:bg-surface-container-low transition-colors" data-category="shopping" data-merchant="target superstore" data-type="expense">
+<div class="flex items-center gap-space-md min-w-0">
+<div class="w-11 h-11 rounded-xl bg-error-container/40 text-error flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[22px]">storefront</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-title text-title text-on-surface truncate">Target Superstore</span>
+<div class="flex items-center gap-1.5 mt-0.5">
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Shopping</span>
+<span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+<span class="font-label-sm text-label-sm text-secondary bg-surface-container px-1.5 py-0.5 rounded">Debit Card</span>
+</div>
+</div>
+</div>
+<div class="text-right flex-shrink-0 pl-3">
+<div class="font-headline-sm text-headline-sm text-on-surface font-mono-numeric">-$112.45</div>
+<span class="font-label-sm text-label-sm text-outline block mt-0.5">7:05 PM</span>
+</div>
+</div>
+<div class="h-[1px] bg-surface-container mx-space-md"></div>
+<!-- Row 2: Apple One Subscription -->
+<div class="transaction-item px-space-md py-3.5 flex items-center justify-between active:bg-surface-container-low transition-colors" data-category="entertainment subscriptions" data-merchant="apple one subscription" data-type="expense">
+<div class="flex items-center gap-space-md min-w-0">
+<div class="w-11 h-11 rounded-xl bg-secondary-fixed/50 text-secondary flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[22px]">smart_display</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-title text-title text-on-surface truncate">Apple One Subscription</span>
+<div class="flex items-center gap-1.5 mt-0.5">
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Entertainment</span>
+<span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+<span class="font-label-sm text-label-sm text-secondary bg-surface-container px-1.5 py-0.5 rounded">Apple Pay</span>
+</div>
+</div>
+</div>
+<div class="text-right flex-shrink-0 pl-3">
+<div class="font-headline-sm text-headline-sm text-on-surface font-mono-numeric">-$19.95</div>
+<span class="font-label-sm text-label-sm text-outline block mt-0.5">3:10 PM</span>
+</div>
+</div>
+<div class="h-[1px] bg-surface-container mx-space-md"></div>
+<!-- Row 3: Freelance Design Payout (Income) -->
+<div class="transaction-item px-space-md py-3.5 flex items-center justify-between bg-primary-fixed/10 active:bg-primary-fixed/20 transition-colors" data-category="income salary" data-merchant="freelance design payout" data-type="income">
+<div class="flex items-center gap-space-md min-w-0">
+<div class="w-11 h-11 rounded-xl bg-primary text-on-primary flex items-center justify-center flex-shrink-0 shadow-[0_2px_8px_rgba(0,105,72,0.25)]">
+<span class="material-symbols-outlined text-[22px]">payments</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1.5">
+<span class="font-title text-title text-on-surface truncate">Freelance Design Payout</span>
+<span class="w-2 h-2 rounded-full bg-primary flex-shrink-0 animate-pulse"></span>
+</div>
+<div class="flex items-center gap-1.5 mt-0.5">
+<span class="font-body-sm text-body-sm text-primary font-semibold">Income</span>
+<span class="w-1 h-1 rounded-full bg-primary/40"></span>
+<span class="font-label-sm text-label-sm text-on-primary-fixed-variant bg-primary-fixed/60 px-1.5 py-0.5 rounded">Direct Deposit</span>
+</div>
+</div>
+</div>
+<div class="text-right flex-shrink-0 pl-3">
+<div class="font-headline-sm text-headline-sm text-primary font-mono-numeric font-bold">+$1,250.00</div>
+<span class="font-label-sm text-label-sm text-primary/70 block mt-0.5">10:00 AM</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Group 4: Sunday, Oct 20 -->
+<div class="transaction-group flex flex-col gap-space-sm">
+<div class="flex items-center justify-between px-1">
+<span class="font-label-md text-label-md text-on-surface font-semibold tracking-wide">Sunday, Oct 20</span>
+<span class="font-mono-numeric text-label-sm text-on-surface-variant">2 items • -$131.10</span>
+</div>
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0_2px_12px_rgba(0,0,0,0.03)] flex flex-col">
+<!-- Row 1: ConEdison Utility -->
+<div class="transaction-item px-space-md py-3.5 flex items-center justify-between active:bg-surface-container-low transition-colors" data-category="bills utilities" data-merchant="conedison utility" data-type="expense">
+<div class="flex items-center gap-space-md min-w-0">
+<div class="w-11 h-11 rounded-xl bg-tertiary-fixed/60 text-tertiary flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[22px]">bolt</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-title text-title text-on-surface truncate">ConEdison Utility</span>
+<div class="flex items-center gap-1.5 mt-0.5">
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Bills</span>
+<span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+<span class="font-label-sm text-label-sm text-secondary bg-surface-container px-1.5 py-0.5 rounded">Bank Transfer</span>
+</div>
+</div>
+</div>
+<div class="text-right flex-shrink-0 pl-3">
+<div class="font-headline-sm text-headline-sm text-on-surface font-mono-numeric">-$74.30</div>
+<span class="font-label-sm text-label-sm text-outline block mt-0.5">4:45 PM</span>
+</div>
+</div>
+<div class="h-[1px] bg-surface-container mx-space-md"></div>
+<!-- Row 2: Trader Joe's -->
+<div class="transaction-item px-space-md py-3.5 flex items-center justify-between active:bg-surface-container-low transition-colors" data-category="groceries" data-merchant="trader joe's" data-type="expense">
+<div class="flex items-center gap-space-md min-w-0">
+<div class="w-11 h-11 rounded-xl bg-primary-fixed/40 text-primary flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[22px]">shopping_basket</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-title text-title text-on-surface truncate">Trader Joe’s</span>
+<div class="flex items-center gap-1.5 mt-0.5">
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Groceries</span>
+<span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+<span class="font-label-sm text-label-sm text-secondary bg-surface-container px-1.5 py-0.5 rounded">Apple Pay</span>
+</div>
+</div>
+</div>
+<div class="text-right flex-shrink-0 pl-3">
+<div class="font-headline-sm text-headline-sm text-on-surface font-mono-numeric">-$56.80</div>
+<span class="font-label-sm text-label-sm text-outline block mt-0.5">11:30 AM</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Empty State Delight Box (Hidden by default, shown when query returns 0 matches) -->
+<div class="hidden flex-col items-center justify-center text-center py-12 px-space-lg bg-surface-container-lowest rounded-xl" id="search-empty-state">
+<div class="w-16 h-16 rounded-full bg-surface-container flex items-center justify-center text-outline mb-3">
+<span class="material-symbols-outlined text-[32px]">travel_explore</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">No transactions found</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant max-w-[240px] mt-1">
+      We couldn’t spot anything matching that search. Try another word or clear filters.
+    </p>
+<button class="mt-4 px-4 py-2 rounded-xl bg-primary text-on-primary font-label-md text-label-md active:scale-95 transition-transform" id="reset-filter-btn">
+      Reset Search
+    </button>
+</div>
+<!-- End of Feed Tactile Hint -->
+<div class="flex items-center justify-center gap-space-xs text-outline py-2">
+<span class="w-1.5 h-1.5 rounded-full bg-outline-variant"></span>
+<span class="font-label-sm text-label-sm">End of monthly statements</span>
+<span class="w-1.5 h-1.5 rounded-full bg-outline-variant"></span>
+</div>
+</div>
+<script>
+  (function() {
+    const searchInput = document.getElementById('search-input');
+    const clearBtn = document.getElementById('search-clear-btn');
+    const emptyState = document.getElementById('search-empty-state');
+    const filterPills = document.querySelectorAll('.filter-pill');
+    const transactionGroups = document.querySelectorAll('.transaction-group');
+    const transactionItems = document.querySelectorAll('.transaction-item');
+    const resetBtn = document.getElementById('reset-filter-btn');
+
+    let currentTypeFilter = 'all';
+
+    function runFilters() {
+      const query = (searchInput.value || '').trim().toLowerCase();
+      let totalVisible = 0;
+
+      transactionGroups.forEach(group => {
+        let groupHasVisibleItems = false;
+        const items = group.querySelectorAll('.transaction-item');
+
+        items.forEach(item => {
+          const merchant = item.getAttribute('data-merchant') || '';
+          const category = item.getAttribute('data-category') || '';
+          const itemType = item.getAttribute('data-type') || '';
+
+          const matchesSearch = query === '' || merchant.includes(query) || category.includes(query);
+          const matchesType = currentTypeFilter === 'all' || 
+                              currentTypeFilter === 'month' ||
+                              currentTypeFilter === itemType;
+
+          if (matchesSearch && matchesType) {
+            item.style.display = 'flex';
+            groupHasVisibleItems = true;
+            totalVisible++;
+          } else {
+            item.style.display = 'none';
+          }
+        });
+
+        // Toggle date headers/group wrappers based on whether any item inside is visible
+        group.style.display = groupHasVisibleItems ? 'flex' : 'none';
+      });
+
+      if (totalVisible === 0) {
+        emptyState.classList.remove('hidden');
+        emptyState.classList.add('flex');
+      } else {
+        emptyState.classList.add('hidden');
+        emptyState.classList.remove('flex');
+      }
+
+      if (query.length > 0) {
+        clearBtn.classList.remove('opacity-0', 'pointer-events-none');
+        clearBtn.classList.add('opacity-100', 'pointer-events-auto');
+      } else {
+        clearBtn.classList.add('opacity-0', 'pointer-events-none');
+        clearBtn.classList.remove('opacity-100', 'pointer-events-auto');
+      }
+    }
+
+    searchInput.addEventListener('input', runFilters);
+
+    clearBtn.addEventListener('click', function() {
+      searchInput.value = '';
+      searchInput.focus();
+      runFilters();
+    });
+
+    if (resetBtn) {
+      resetBtn.addEventListener('click', function() {
+        searchInput.value = '';
+        currentTypeFilter = 'all';
+        filterPills.forEach(p => {
+          p.classList.remove('bg-inverse-surface', 'text-inverse-on-surface');
+          p.classList.add('bg-surface-container-lowest', 'text-on-surface-variant');
+        });
+        const allPill = document.querySelector('[data-filter="all"]');
+        if (allPill) {
+          allPill.classList.add('bg-inverse-surface', 'text-inverse-on-surface');
+          allPill.classList.remove('bg-surface-container-lowest', 'text-on-surface-variant');
+        }
+        runFilters();
+      });
+    }
+
+    filterPills.forEach(pill => {
+      pill.addEventListener('click', function() {
+        const filterVal = this.getAttribute('data-filter');
+        if (filterVal === 'categories' || filterVal === 'payment') return;
+
+        filterPills.forEach(p => {
+          p.classList.remove('bg-inverse-surface', 'text-inverse-on-surface');
+          p.classList.add('bg-surface-container-lowest', 'text-on-surface-variant');
+        });
+
+        this.classList.add('bg-inverse-surface', 'text-inverse-on-surface');
+        this.classList.remove('bg-surface-container-lowest', 'text-on-surface-variant');
+
+        currentTypeFilter = filterVal;
+        runFilters();
+      });
+    });
+  })();
+</script></main><div class="fixed bottom-0 w-full z-50 pb-safe pointer-events-none"><div class="px-margin pb-space-sm pointer-events-auto"><nav class="relative bg-surface-container-lowest/90 backdrop-blur-xl rounded-full shadow-[0_8px_30px_rgb(0,0,0,0.08)] px-space-sm py-space-xs" data-active-classes="text-primary font-label-md"><div class="flex items-center justify-between h-14"><a class="flex-1 flex flex-col items-center justify-center min-w-[44px] h-11 text-on-surface-variant transition-colors" data-path="dashboard" href="#"><span class="material-symbols-outlined text-[22px]">grid_view</span><span class="font-label-sm text-label-sm mt-0.5">Home</span></a><a aria-current="page" class="flex-1 flex flex-col items-center justify-center min-w-[44px] h-11 transition-colors text-primary font-label-md" data-path="transactions" href="#"><span class="material-symbols-outlined text-[22px]">receipt_long</span><span class="font-label-sm text-label-sm mt-0.5">Expenses</span></a><div class="flex-1 flex items-center justify-center"><a class="w-12 h-12 rounded-full bg-primary text-on-primary flex items-center justify-center shadow-[0_4px_14px_rgba(0,105,72,0.35)] active:scale-95 transition-transform" data-path="add-expense" href="#"><span class="material-symbols-outlined text-[26px]">add</span></a></div><a class="flex-1 flex flex-col items-center justify-center min-w-[44px] h-11 text-on-surface-variant transition-colors" data-path="analytics" href="#"><span class="material-symbols-outlined text-[22px]">bar_chart_4_bars</span><span class="font-label-sm text-label-sm mt-0.5">Analytics</span></a><a class="flex-1 flex flex-col items-center justify-center min-w-[44px] h-11 text-on-surface-variant transition-colors" data-path="budget-planner" href="#"><span class="material-symbols-outlined text-[22px]">account_balance_wallet</span><span class="font-label-sm text-label-sm mt-0.5">Budgets</span></a></div></nav></div></div></body></html>
